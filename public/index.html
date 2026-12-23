@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аптека — Главная</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-emerald-50 text-slate-800 min-h-screen flex flex-col">
+
+<header class="bg-emerald-700 text-white shadow">
+    <nav class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="/" class="text-xl font-bold">💊 Аптека</a>
+        <div class="space-x-4">
+            <a href="/login.html" class="hover:underline">Вход</a>
+            <a href="/register.html" class="hover:underline">Регистрация</a>
+        </div>
+    </nav>
+</header>
+
+<main class="flex-1 max-w-5xl mx-auto px-4 py-12">
+    <h1 class="text-3xl font-bold mb-4">Добро пожаловать в аптеку</h1>
+    <p class="text-slate-600 mb-8">
+        Учебный проект по дисциплине «Проектирование, разработка и оптимизация веб-приложений».
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl shadow p-6">
+            <h2 class="font-semibold text-lg mb-2">Препараты</h2>
+            <p class="text-sm text-slate-600">Учёт лекарственных средств: название, производитель, цена, срок годности.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6">
+            <h2 class="font-semibold text-lg mb-2">Роли</h2>
+            <p class="text-sm text-slate-600">Пользователи с ролью <b>user</b> и администратор с ролью <b>admin</b>.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6">
+            <h2 class="font-semibold text-lg mb-2">Firebase</h2>
+            <p class="text-sm text-slate-600">Аутентификация и хранение данных в Cloud Firestore.</p>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-emerald-700 text-white text-center py-3 text-sm">
+    © 2026 Аптека
+</footer>
+
+</body>
+</html>
