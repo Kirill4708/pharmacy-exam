@@ -1,3 +1,4 @@
+// Модуль регистрации и входа через Firebase Authentication
 import { auth, db } from "./firebase.js";
 import {
     createUserWithEmailAndPassword,
