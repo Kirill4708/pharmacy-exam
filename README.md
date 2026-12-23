@@ -17,3 +17,6 @@
 ## Роли
 - `user` — назначается при регистрации
 - `admin` — назначается вручную в консоли Firestore (`users/{uid}` → поле `role: "admin"`)
+
+## Авторизация
+Регистрация и вход выполняются через Firebase Authentication (Email/Password).
